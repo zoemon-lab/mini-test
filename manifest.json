@@ -1,0 +1,27 @@
+{
+  "name": "ミニテストメーカー｜全教科の小テスト",
+  "short_name": "ミニテストメーカー",
+  "description": "国語・社会・数学・理科・英語など、どの教科でも使える小テストづくり。問題は7つの形式（選択・複数選択・○×・短答/穴うめ・並べかえ・組み合わせ・記述）で、図や写真もつけられます。Excelの「問題⇥答え」やKahootの表を貼りつけるだけで",
+  "id": "/mini-test/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
